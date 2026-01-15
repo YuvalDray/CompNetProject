@@ -1,0 +1,11 @@
+msg_id,app_protocol,src_app,dst_app,message,timestamp
+1,HTTP,client_browser,web_server,GET /index.html,0.015
+2,HTTP,web_server,client_browser,HTTP/1.1 200 OK,0.042
+3,HTTP,client_browser,web_server,GET /style.css,0.088
+4,HTTP,web_server,client_browser,HTTP/1.1 200 OK (CSS),0.121
+5,HTTP,client_browser,web_server,GET /script.js,0.178
+6,HTTP,web_server,client_browser,HTTP/1.1 200 OK (JS),0.209
+7,HTTP,client_browser,web_server,"POST /login username=yuval",1.015
+8,HTTP,web_server,client_browser,"HTTP/1.1 302 Redirect /home",1.081
+9,HTTP,client_browser,web_server,GET /home,1.134
+10,HTTP,web_server,client_browser,HTTP/1.1 200 OK (Home Page),1.166
